@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doações | ONG Caminhar Juntos</title>
+  <meta name="description" content="ONG Caminhar Juntos - Faça sua doação e apoie nossos projetos sociais.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta name="author" content="Kesia Paola Facchin">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container header-grid">
+      <button class="btn-icon hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span class="hamburger-box"><span class="hamburger-inner"></span></span>
+      </button>
+      <nav class="nav" id="main-nav" aria-label="Menu principal">
+        <ul class="menu-principal">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="projetos.html">Projetos</a>
+            <ul>
+              <li><a href="projetos.html#semente">Sementes do Amanhã</a></li>
+              <li><a href="projetos.html#oficinas">Mulheres em Ação</a></li>
+              <li><a href="projetos.html#cultura">Cultura que Transforma</a></li>
+              <li><a href="projetos.html#saude">Saúde na Comunidade</a></li>
+              <li><a href="projetos.html#animais">Amigos de Patas</a></li>
+            </ul>
+          </li>
+          <li><a href="voluntariado.html">Voluntariado</a></li>
+          <li><a href="doacoes.html" aria-current="page">Doações</a></li>
+          <li><a href="transparencia.html">Transparência</a></li>
+          <li><a href="contato.html">Contato</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <div class="container">
+      <section aria-labelledby="apoie-titulo">
+        <h1 id="apoie-titulo">Apoie com uma Doação</h1>
+        <p>Toda doação é fundamental para manter nossos projetos vivos. Doe com segurança e acompanhe como os recursos são utilizados.</p>
+      </section>
+
+      <section aria-labelledby="dados-titulo">
+        <h2 id="dados-titulo">Dados para Doação</h2>
+        <ul>
+          <li>PIX (CNPJ): 12.345.678/0001-99</li>
+          <li>Chave e-mail: doacao@ongcaminharjuntos.org.br</li>
+          <li>Banco: 000 - Banco Social</li>
+          <li>Agência: 1234</li>
+          <li>Conta: 56789-0</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="form-titulo">
+      <h2 id="form-titulo">Formulário de Doação</h2>
+      
+      <form class="formulario" action="#" method="post">
+        <fieldset class="form-group">
+          <legend>Informações Pessoais</legend>
+
+          <label for="nome">Nome Completo:</label>
+          <input type="text" id="nome" name="nome" class="input-text" required>
+
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" class="input-text" required>
+
+          <label for="valor">Valor da Doação:</label>
+          <select id="valor" name="valor" class="select-multiple" required>
+            <option value="">Selecione um valor</option>
+            <option value="10">R$10</option>
+            <option value="20">R$20</option>
+            <option value="50">R$50</option>
+            <option value="100">R$100</option>
+            <option value="outro">Outro valor</option>
+          </select>
+
+          <label for="outro_valor">Outro valor (R$):</label>
+          <input type="number" id="outro_valor" name="outro_valor" class="input-text" min="1" step="1" placeholder="Ex: 25" disabled>
+
+          <fieldset class="form-group">
+            <legend>Tipo de Doação</legend>
+            <label class="radio-label">
+              <input type="radio" name="tipo-doacao" value="unica" required checked> Doação Única
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="tipo-doacao" value="mensal" required> Doação Mensal
+            </label>
+          </fieldset>
+
+          <label for="projeto-destino">Projeto de Destino:</label>
+          <select id="projeto-destino" name="projeto-destino" class="select-multiple">
+            <option value="geral">Onde for mais necessário</option>
+            <option value="educacao">Sementes do Amanhã</option>
+            <option value="mulheres">Mulheres em Ação</option>
+            <option value="cultura">Cultura que Transforma</option>
+            <option value="saude">Saúde na Comunidade</option>
+            <option value="animais">Amigos de Patas</option>
+          </select>
+
+          <label for="pagamento">Forma de Pagamento:</label>
+          <select id="pagamento" name="pagamento" class="select-multiple" required>
+            <option value="">Selecione</option>
+            <option value="pix">PIX</option>
+            <option value="cartao">Cartão de Crédito</option>
+            <option value="boleto">Boleto Bancário</option>
+          </select>
+
+          <button type="submit" class="btn liquid" style="margin-top: 1.5rem;">Fazer Doação</button>
+        </fieldset>
+      </form>
+    </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 ONG Caminhar Juntos</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/formulario.js" defer></script>
+  <script src="assets/js/ui.js" defer></script>
+</body>
+</html>
